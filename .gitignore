@@ -1,0 +1,41 @@
+# Local secrets and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.uv-cache/
+.python-version.local
+
+# Python build artifacts, caches and local tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local CrewAI state and unused scaffold files
+.crewai/
+.crewai-test-storage/
+*.log
+*.pkl
+*.sqlite*
+*.db
+/AGENTS.md
+/knowledge/user_preference.txt
+/src/engineering_team/tools/custom_tool.py
+
+# Live output is regenerated. Keep the uv workspace member in fresh clones.
+/sandbox/*
+!/sandbox/pyproject.toml
